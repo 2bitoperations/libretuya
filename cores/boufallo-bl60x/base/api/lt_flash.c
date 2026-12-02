@@ -1,4 +1,5 @@
-/* BL602 flash chip ID for the common LibreTiny flash API (lt_flash_get_size() uses FLASH_LENGTH when the board sets it). */
+/* BL602 flash chip ID for the common LibreTiny flash API (lt_flash_get_size() uses FLASH_LENGTH when the board sets
+ * it). */
 
 #include <FreeRTOS.h>
 #include <bl602_xip_sflash.h>
